@@ -1,5 +1,5 @@
 # Getting Started with VRSurveyKit
-This guide will walk you through the initial setup for using the VRSurveyKit in your Unity project.
+This guide will walk you through the initial setup for using the **VRSurveyKit** in your Unity project.
 
 ## Prerequisites
 Before adding VRSurveyKit to your project, make sure you have:
@@ -20,7 +20,7 @@ Once the package is imported:
 ![Screenshot 2024-11-13 154834](https://github.com/user-attachments/assets/237481b0-092b-4828-be8a-54b064335706)
 
 ### Step 3: Configure the Interaction Element
-Locate the **Questionnaire Manager** in the Unity Inspector panel. This manager handles survey interactions.
+Locate the **[Questionnaire Manager](https://github.com/70NA5/VRSurveyKit/wiki/Questionnaire-Manager)** in the Unity Inspector panel. This manager handles survey interactions.
 Drag the Index Finger GameObject of the Leap Motion hand (or any GameObject intended for interaction) into the designated field within the Questionnaire Manager.
 
 ![Screenshot 2024-11-13 155026](https://github.com/user-attachments/assets/8091905f-8693-4432-b24e-80770de7378c)
