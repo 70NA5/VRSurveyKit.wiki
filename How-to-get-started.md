@@ -22,6 +22,7 @@ Once the package is imported:
 ### Step 3: Configure the Interaction Element
 Locate the **Questionnaire Manager** in the Unity Inspector panel. This manager handles survey interactions.
 Drag the Index Finger GameObject of the Leap Motion hand (or any GameObject intended for interaction) into the designated field within the Questionnaire Manager.
+
 ![Screenshot 2024-11-13 155026](https://github.com/user-attachments/assets/8091905f-8693-4432-b24e-80770de7378c)
 
 ### Step 4: Start and Test the Survey
