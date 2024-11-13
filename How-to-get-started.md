@@ -4,7 +4,7 @@ This guide will walk you through the initial setup for using the **VRSurveyKit**
 ## Prerequisites
 Before adding VRSurveyKit to your project, make sure you have:
 
-* **SteamVR **and **Leap Motion** packages installed and set up in your Unity scene.
+* **SteamVR** and **Leap Motion** packages installed and set up in your Unity scene.
 * Unity version 2022.3.24F (or higher) compatible with SteamVR and Leap Motion's Gemini V5.20.
 ### Step 1: Import VRSurveyKit
 * Download the VRSurveyKit package from the repository.
@@ -13,7 +13,7 @@ Before adding VRSurveyKit to your project, make sure you have:
 Once the package is imported:
 
 * Option 1: Create a custom survey using the VRSurveyKit assets.
-* Option 2: Use the **Example Survey Prefab **included in the package for a quick start.
+* Option 2: Use the **Example Survey Prefab** included in the package for a quick start.
 ![Screenshot 2024-11-13 154907](https://github.com/user-attachments/assets/eca40d60-db69-458f-8d36-26fda50619c9)
 
 **Note**: When you add the survey to your scene, a pop-up may prompt you to import TextMeshPro (TMP) essentials. Select “Import TMP Essentials” to proceed.
