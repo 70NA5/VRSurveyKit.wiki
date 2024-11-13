@@ -29,6 +29,6 @@ Drag the Index Finger GameObject of the Leap Motion hand (or any GameObject inte
 Launch your scene to start the survey. By default, it will appear at coordinates (0, 0, 0) in the scene.
 Complete the survey as prompted; answers will automatically be saved to a CSV file for later analysis.
 ### Additional Information
-The **PageNavigator **script within the survey template is integral for navigating multi-page surveys. Details on configuring and customizing PageNavigator are provided on a separate page in this wiki.
+The **[Page Navigator](https://github.com/70NA5/VRSurveyKit/wiki/Page-Navigator)** script within the survey template is integral for navigating multi-page surveys. Details on configuring and customizing PageNavigator are provided on a separate page in this wiki.
 
 With these steps, you should be able to set up and test the VRSurveyKit in your VR environment. Happy surveying!
