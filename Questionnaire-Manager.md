@@ -15,7 +15,7 @@ The **QuestionnaireManager** script is the core component managing survey intera
   * The script can be set to attach the survey directly to the HMD (Head-Mounted Display) if `attachedToHMD `is enabled, placing it within the user's field of vision. (Note: Only intended for testing in development)
 
 * **Survey and Page Management**:
-  * The `surveys `list stores multiple **PageNavigator **instances, allowing the script to manage multiple surveys.
+  * The `surveys `list stores multiple **PageNavigator** instances, allowing the script to manage multiple surveys.
   * **SpawnSurvey(Vector3 position, int surveyID)**: This function spawns a specified survey (using `surveyID`) at a given position in the VR space.
   * **SpawnEndPage(Vector3 position)**: Instantiates a custom end page at a specified position, shown once the survey is complete.
 
@@ -23,14 +23,14 @@ The **QuestionnaireManager** script is the core component managing survey intera
   * **CloseWithoutSave(int surveyID):** Closes a survey without saving responses, useful for situations where the user wants to exit or reset without retaining the data.
 
 * **Proximity Checking and Interaction:**
-  * The **CheckProximity **method monitors the index fingers’ positions relative to survey buttons.
+  * The **CheckProximity** method monitors the index fingers’ positions relative to survey buttons.
   * If a finger remains within the checkDistance for holdTime, it triggers the button’s action (e.g., selecting an answer).
 
 ## Inspector Variables
 * **leftIndexFinger / rightIndexFinger:** Assign the Transform of each index finger for interaction tracking.
 * **endPage**: Assign a custom end page GameObject that appears when the survey concludes.
 * **checkDistance**: Sets the distance threshold from buttons required to trigger interactions.
-* * holdTime: Specifies how long the finger should stay on a button for it to be activated.
+* **holdTime**: Specifies how long the finger should stay on a button for it to be activated.
 * **surveyDist / surveyTilt**: Configure the distance and angle of the survey display.
 * **attachedToHMD**: If enabled, attaches the survey to the HMD for a head-locked experience. (Only for development)
 * **surveys**: A list to hold all survey objects, which can be navigated and controlled individually.
