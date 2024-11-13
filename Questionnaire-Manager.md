@@ -1,6 +1,6 @@
 # QuestionnaireManager Script Documentation
 
-The **QuestionnaireManager ** script is the core component managing survey interactions within the VRSurveyKit. This script allows for proximity-based survey navigation using Leap Motion hand tracking, enabling users to complete surveys via hand gestures without physical controllers.
+The **QuestionnaireManager** script is the core component managing survey interactions within the VRSurveyKit. This script allows for proximity-based survey navigation using Leap Motion hand tracking, enabling users to complete surveys via hand gestures without physical controllers.
 
 # Key Functionalities
 * **Finger Proximity Detection:**
