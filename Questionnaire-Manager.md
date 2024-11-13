@@ -5,7 +5,7 @@ The **QuestionnaireManager **script is the core component managing survey intera
 # Key Functionalities
 * **Finger Proximity Detection:**
 
-* * The script checks the proximity between the index fingers (left and right) and the interactive buttons in the survey.
+  * The script checks the proximity between the index fingers (left and right) and the interactive buttons in the survey.
   * The distance threshold for interaction is set by `checkDistance ` (default is `0.05`).
   * Users must hold their finger near a button for a duration specified by `holdTime `(default is **2** seconds) for the button to be "clicked."
 
